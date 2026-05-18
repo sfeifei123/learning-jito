@@ -43,9 +43,9 @@ export const JITO_TIP_ACCOUNTS = [
   "3AVi9Tg9Uo68tJfuvoKvqKNWKkC5wPdSSdeBnizKZ6jT",
 ] as const;
 
-export const JITO_HTTP_POOL_MAX_IDLE_PER_HOST = 16;
-export const JITO_HTTP_TIMEOUT_MS = 3_000;
-export const JITO_HTTP_CONNECT_TIMEOUT_MS = 2_000;
+export const JITO_HTTP_POOL_MAX_IDLE_PER_HOST = 8;
+export const JITO_HTTP_TIMEOUT_MS = 5_000;
+export const JITO_HTTP_CONNECT_TIMEOUT_MS = 5_000;
 
 let sharedClient: AxiosInstance | undefined;
 
