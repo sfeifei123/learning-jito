@@ -1,6 +1,3 @@
-// Dependencies:
-//   npm install @solana/web3.js axios http-proxy-agent https-proxy-agent
-
 import axios, { type AxiosInstance } from "axios";
 import { Agent as HttpAgent } from "node:http";
 import { Agent as HttpsAgent } from "node:https";
